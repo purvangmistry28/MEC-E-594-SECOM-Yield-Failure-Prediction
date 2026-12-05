@@ -1,0 +1,52 @@
+{
+  "configuration": "Random forest / correlation_filtered",
+  "parameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": "balanced_subsample",
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 3,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 500,
+    "n_jobs": 2,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "feature_counts": {
+    "Sensors_used": 271,
+    "Model_inputs": 271,
+    "Missingness_indicators": 0
+  },
+  "global_sample_size": 80,
+  "examples": {
+    "caught_failure": 1327,
+    "false_alert": 1326,
+    "missed_failure": 1365
+  },
+  "policy": "reference ceiling top-20% batch ranking",
+  "environment": {
+    "python": "3.12.16",
+    "seed": 42,
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "matplotlib": "3.10.8",
+      "openpyxl": "3.1.5",
+      "shap": "0.54.1"
+    },
+    "workbook_sha256": "c32faa52d41f2272f227d2377c504e10c5e47a793e038d85040f149abe3d178e",
+    "sensor_order_sha256": "3aea13b9f709e1dcccf45f724493a012751f7907b1a330637801b540593d8aa8",
+    "content_sha256": "26f0f33bdae255ead498442e03e60e1d0a5869f9618fedef59a0fc4775824fc5"
+  }
+}

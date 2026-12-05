@@ -1,0 +1,8 @@
+,Whole_dataset_count
+Raw sensors,590
+Constant/all-missing,116
+More than 50% missing,28
+After missing/constant filters,446
+Correlated pairs > .95,272
+Columns removed by correlation rule,174
+After correlation removal,272

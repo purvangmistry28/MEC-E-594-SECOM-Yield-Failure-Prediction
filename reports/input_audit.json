@@ -1,0 +1,18 @@
+{
+  "workbook_sha256": "c32faa52d41f2272f227d2377c504e10c5e47a793e038d85040f149abe3d178e",
+  "rows": 1567,
+  "sensors": 590,
+  "failures": 104,
+  "seed": 42,
+  "python": "3.12.16",
+  "sensor_order_sha256": "3aea13b9f709e1dcccf45f724493a012751f7907b1a330637801b540593d8aa8",
+  "content_sha256": "26f0f33bdae255ead498442e03e60e1d0a5869f9618fedef59a0fc4775824fc5",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3"
+  },
+  "notes": "Content fingerprint uses pandas hashing; compare under the recorded package versions."
+}

@@ -1,0 +1,15 @@
+{
+  "repository_version": "1.0.0",
+  "automated_tests_passed": 7,
+  "later_ceiling_metrics_notebook_library_agree": true,
+  "later_strict_cap_metrics_notebook_library_agree": true,
+  "selected_model_scores_agree": true,
+  "global_shap_contributions_agree": true,
+  "notebook_successful_code_cells": 14,
+  "notebook_execution_backend": "Fresh Python process; native Jupyter kernel transport unavailable",
+  "source_parses": true,
+  "markdown_image_paths_exist": true,
+  "raw_data_included": false,
+  "serialized_models_included": false,
+  "model_artifact_lineage": "Existing verified development-fitted v0.2 artifacts; estimator/preprocessing settings unchanged in v1.0. New CLI evaluation and SHAP executed successfully."
+}

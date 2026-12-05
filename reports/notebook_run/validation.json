@@ -1,0 +1,13 @@
+{
+  "all_14_code_cells_passed": true,
+  "duplicate_top_level_definitions": false,
+  "evaluation_and_shap_same_fitted_model": true,
+  "random_forest_settings": {
+    "n_estimators": 500,
+    "min_samples_leaf": 3,
+    "class_weight": "balanced_subsample",
+    "random_state": 42
+  },
+  "execution_backend": "Fresh Python process; sequential code-cell execution and captured outputs. Native Jupyter kernel transport was unavailable in this environment.",
+  "note": "Use the outputs of this run consistently. Earlier uploaded notebooks used different fitted configurations."
+}
